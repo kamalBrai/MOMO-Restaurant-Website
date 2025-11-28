@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}
+Privacy
+{% endblock title %}
+
+{% block content %}
+
+<!-- Add top padding to prevent content from being hidden under the fixed navbar -->
+<div class="container pt-15" style="padding-top: 100px;">
+    <h2>Terms and Conditions</h2>
+    <p>Welcome to our website. By using our services, you agree to the following terms and conditions. Please read them
+        carefully.</p>
+
+    <h4>1. Use of the Website</h4>
+    <p>You must use this website in compliance with all applicable laws and regulations. Any unauthorized use may result
+        in termination of access.</p>
+
+    <h4>2. Intellectual Property</h4>
+    <p>All content on this site, including text, graphics, logos, and images, is the property of the website owner and
+        protected by copyright laws.</p>
+
+    <h4>3. User Responsibilities</h4>
+    <ul>
+        <li>You are responsible for maintaining the confidentiality of your account information.</li>
+        <li>You agree not to misuse the services or interfere with the platform's operation.</li>
+    </ul>
+
+    <h4>4. Modifications</h4>
+    <p>We reserve the right to change or update these terms at any time without prior notice. Continued use of the site
+        constitutes acceptance of the updated terms.</p>
+
+    <p>If you have questions about our terms, please <a href="{% url 'contact' %}">contact us</a>.</p>
+</div>
+
+{% endblock content %}

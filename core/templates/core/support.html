@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}
+Privacy
+{% endblock title %}
+{% block content %}
+
+<div class="container mt-5">
+    <h2>Support</h2>
+    <p>Need help? We’re here for you. Below are some ways you can get support or assistance regarding our services.</p>
+
+    <h4>Contact Support</h4>
+    <p>If you're experiencing any issues, feel free to reach out via our <a href="{% url 'contact' %}">Contact Us</a>
+        page.</p>
+
+    <h4>Frequently Asked Questions (FAQ)</h4>
+    <ul>
+        <li><strong>How do I create an account?</strong> – Go to the Sign Up page and fill out the required fields.</li>
+        <li><strong>I forgot my password. What do I do?</strong> – Use the "Forgot Password" link on the login page to
+            reset it.</li>
+        <li><strong>How can I update my profile?</strong> – Log in to your account and go to the profile section.</li>
+    </ul>
+
+    <h4>Live Chat</h4>
+    <p>Live chat support is available during business hours (9AM–5PM). Look for the chat icon in the bottom-right
+        corner.</p>
+
+    <h4>Feedback</h4>
+    <p>Your feedback helps us improve. Let us know what you think via the <a href="{% url 'contact' %}">Contact Us</a>
+        form.</p>
+</div>
+
+
+
+
+{% endblock content %}

@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}
+Privacy
+{% endblock title %}
+{% block content %}
+
+<div class="container mt-5">
+    <h2>Privacy Policy</h2>
+    <p>We value your privacy and are committed to protecting your personal information. This Privacy Policy explains how
+        we collect, use, and safeguard your data.</p>
+
+    <h4>Information We Collect</h4>
+    <p>We may collect personal information such as your name, email address, phone number, and any other details you
+        provide when contacting us or using our services.</p>
+
+    <h4>How We Use Your Information</h4>
+    <ul>
+        <li>To respond to your inquiries or requests.</li>
+        <li>To improve our website and services.</li>
+        <li>To send updates, offers, or important information (if you’ve opted in).</li>
+    </ul>
+
+    <h4>Data Protection</h4>
+    <p>We take appropriate measures to protect your information from unauthorized access, disclosure, or misuse.</p>
+
+    <h4>Third-Party Services</h4>
+    <p>We do not sell or share your personal information with third parties, except when required by law or to provide
+        services you've requested.</p>
+
+    <h4>Changes to This Policy</h4>
+    <p>We may update our privacy policy from time to time. Any changes will be posted on this page.</p>
+
+    <p>If you have any questions or concerns about this policy, feel free to <a href="{% url 'contact' %}">contact
+            us</a>.</p>
+</div>
+
+
+
+{% endblock content %}

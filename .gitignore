@@ -1,0 +1,90 @@
+# Python
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info
+dist
+build
+eggs
+.eggs
+parts
+bin
+var
+sdist
+develop-eggs
+.installed.cfg
+lib
+lib64
+__pycache__/
+*.pyc
+
+# Virtual Environment
+myenv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+/media
+/staticfiles
+/static_root
+
+# Environment Variables - VERY IMPORTANT!
+.env
+.env.local
+.env.*.local
+*.env
+# But allow .env.example
+!.env.example
+
+# IDE - VSCode
+.vscode/
+*.code-workspace
+.history/
+
+# IDE - PyCharm
+.idea/
+*.iml
+*.iws
+
+# IDE - Other
+*.swp
+*.swo
+*~
+
+# OS Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Testing
+.coverage
+.pytest_cache/
+htmlcov/
+*.cover
+
+# Node (if using)
+node_modules/
+npm-debug.log
+
+# Backup files
+*.bak
+*.backup
+
+# Compiled translations
+*.mo
+*.pot
+
+# Secret keys
+secrets.json
+credentials.json
+*.pem
+*.key
